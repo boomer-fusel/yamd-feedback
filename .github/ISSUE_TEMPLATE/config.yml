@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitslücke privat melden
+    url: https://github.com/boomer-fusel/yamd-feedback/security/advisories/new
+    about: Hinweise auf Sicherheitslücken vertraulich an das Team senden.

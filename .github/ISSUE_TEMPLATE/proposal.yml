@@ -1,0 +1,33 @@
+name: Idee für yamd
+description: Schlage eine neue Funktion oder eine Verbesserung für deine Buchhaltung vor.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dein Beitrag ist sofort öffentlich.** Verwende nur erfundene Beispiele.
+        Bitte teile keine Belege, Kontoauszüge, persönlichen Angaben, Zugangsdaten oder Bildschirmfotos aus deiner Buchhaltung.
+
+        [Bestehende Vorschläge durchsuchen](https://github.com/boomer-fusel/yamd-feedback/issues?q=is%3Aissue) · [Sicherheitslücke privat melden](https://github.com/boomer-fusel/yamd-feedback/security/advisories/new)
+  - type: textarea
+    id: situation
+    attributes:
+      label: Was möchtest du erledigen?
+      description: Beschreibe eine konkrete Aufgabe und was heute umständlich ist.
+      placeholder: Jeden Monat erstelle ich dieselbe Rechnung und tippe die Positionen erneut ein.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Was würde dir helfen?
+      description: Wie würde sich dein Arbeitsablauf dadurch verbessern?
+      placeholder: Ich möchte die Positionen der letzten Rechnung übernehmen und vor dem Versand prüfen.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Öffentlicher Beitrag
+      options:
+        - label: Mein Beitrag enthält keine echten Kunden- oder Buchhaltungsdaten, Zugangsdaten oder Hinweise auf Sicherheitslücken.
+          required: true
